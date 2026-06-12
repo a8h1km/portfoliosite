@@ -19,11 +19,11 @@ const focusAreas = [
 const experiences = [
   {
     company: 'BioCompute Inc',
-    period: 'Jan 2026 - Present',
+    period: 'Jan 2026 - June 2026',
     role: 'Software Development Intern | Part-time',
     summary:
       'Next.js + PostgreSQL production site, edge deployment on Raspberry Pi 5 via Docker + Nginx, CI/CD with GitHub Actions.',
-    isActive: true
+    isActive: false
   },
   {
     company: 'MyManah',
