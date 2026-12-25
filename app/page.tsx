@@ -1,30 +1,15 @@
 import LineWaves from '@/components/LineWaves';
 import PortfolioDock from '@/components/PortfolioDock';
 
-const focusAreas = [
-  {
-    title: 'Production-first builds',
-    summary: 'I focus on reliable systems with clear deployment paths and maintainable codebases.'
-  },
-  {
-    title: 'Backend-heavy full stack',
-    summary: 'React on the front, Spring Boot, FastAPI, or Node on the back, with cloud infra that is practical and cost-aware.'
-  },
-  {
-    title: 'Applied AI that ships',
-    summary: 'From RAG flows to inference optimization, I care about measurable outcomes and developer ergonomics.'
-  }
-];
-
 const experiences = [
   {
     company: 'Tohands',
     period: 'June 2026 - Present',
-    role: 'Software Engineer',
+    role: 'Software Development Engineer',
     summary:
       'Backend, internal tools, and cloud infrastructure for smart billing and payment devices used by small merchants in India.',
     highlights: [
-      'Built the backend and support console for remote device support, giving engineers secure, time-limited access to field devices with a full audit history.',
+      'Built the backend and support console for remote device support (Kotlin, Spring Boot, PostgreSQL, Laravel), giving engineers secure, time-limited access to field devices with a full audit history.',
       'Built a media pipeline for image and video stories, with direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, Terraform infrastructure, and an admin publishing tool.',
       'Built Laravel and Filament tools for support escalation, merchant payments, and settlement operations.',
       'Built a server-side feature-flag service on the OpenFeature and OFREP standards, with rules cached in Redis.',
@@ -38,35 +23,43 @@ const experiences = [
     period: 'Jan 2026 - June 2026',
     role: 'Software Development Intern | Part-time',
     summary:
-      'Next.js + PostgreSQL production site, edge deployment on Raspberry Pi 5 via Docker + Nginx, CI/CD with GitHub Actions.'
+      'Full-stack web apps, internal biotech tooling, and edge deployment infrastructure for a DNA data storage startup.',
+    highlights: [
+      'Built and shipped the production website (Next.js 15, TypeScript, Framer Motion) with an integrated Substack RSS blog feed (ISR revalidation), custom scroll animations, and collaboration contact workflows.',
+      'Built the Admin CMS and job portal (Next.js, PostgreSQL, Supabase, JWT auth) with RESTful APIs, candidate fitment tracking, comments, automated SMTP notifications, and GitHub Actions CI/CD.',
+      'Contributed to BioCompute-ELN, a full-stack electronic lab notebook (Next.js, FastAPI) supporting experiment CRUD, interactive pan/select canvas editing, measurement blocks, and tokenized share links.',
+      'Architected a Dockerized edge deployment for the OT-2 + B2A proof-of-concept (FastAPI, Next.js, Nginx, Cloudflare DNS/SSL) self-hosted on Raspberry Pi 5 with dev/prod separation and zero-downtime deploys.',
+      'Refactored a cross-platform Windows/Linux codebase into a unified Linux-native modular pipeline and worked on the dynamic threshold analysis pipeline, eliminating environment-specific bugs and easing contributor onboarding.'
+    ]
   },
   {
     company: 'MyManah',
     period: 'May 2025 - Aug 2025',
     role: 'Software Development Intern',
     summary:
-      'Full-stack mental health platform on AWS (EC2, RDS, Lambda, Cognito). LoRA fine-tuning cut latency 40%.'
+      'Full-stack mental health platform, AWS cloud architecture, and low-latency LLM inference.',
+    highlights: [
+      'Built a full-stack mental health platform (React.js, FastAPI, TypeScript) with role-based auth, an admin dashboard, dynamic data pipelines, and blog/pricing workflows.',
+      'Designed the AWS architecture using EC2, RDS PostgreSQL, SNS pub/sub, and VPC with gateway routing, plus serverless auth via AWS Lambda and Cognito.',
+      'Designed a real-time AI risk-scoring feature routing requests through a FastAPI inference layer to quantized on-device LLM models.',
+      'Optimized the inference backend with LoRA fine-tuning and model quantization, cutting API latency by 28%, and set up CI/CD pipelines for automated deployments.'
+    ]
   },
   {
     company: 'Crackverbal Edutech',
     period: 'Jan 2025 - Mar 2025',
     role: 'Tech Projects Intern',
     summary:
-      'SEO pipeline improvements (54 -> 85), campaign pages, Zoho CRM automation saving ~3 hrs/week.'
+      'Technical SEO, event-tracked landing pages, and CRM workflow automation.',
+    highlights: [
+      'Restructured HTML semantics and technical web infrastructure, improving the SEO score from 54 to 85.',
+      'Built event-tracked campaign landing pages with JavaScript analytics for funnel and conversion tracking.',
+      'Automated lead and data workflows with Python and Zapier integrated into Zoho CRM, saving ~3 hrs/week of manual entry.'
+    ]
   }
 ];
 
 const projects = [
-  {
-    title: 'Zoomies',
-    description:
-      'A side-scrolling runner for mobile and desktop browsers, with eight animal characters, five worlds, 50 designed levels, and an endless mode. A beam-search solver checks that levels can be cleared, and a simulated player measures how hard they are. In development.',
-    tech: ['TypeScript', 'PixiJS', 'Box2D (WASM)', 'Web Audio', 'esbuild'],
-    accent: 'bg-orange-400',
-    href: 'https://github.com/a8h1km/zoomies',
-    linkLabel: 'GitHub',
-    external: true
-  },
   {
     title: 'RAG Observability Pipeline',
     description:
@@ -74,6 +67,16 @@ const projects = [
     tech: ['Next.js', 'FastAPI', 'ChromaDB', 'LangChain', 'Groq'],
     accent: 'bg-emerald-400',
     href: 'https://github.com/a8h1km/RAGDog',
+    linkLabel: 'GitHub',
+    external: true
+  },
+  {
+    title: 'Zoomies',
+    description:
+      'A side-scrolling runner for mobile and desktop browsers, with eight animal characters, five worlds, 50 designed levels, and an endless mode. A beam-search solver checks that levels can be cleared, and a simulated player measures how hard they are. In development.',
+    tech: ['TypeScript', 'PixiJS', 'Box2D (WASM)', 'Web Audio', 'esbuild'],
+    accent: 'bg-orange-400',
+    href: 'https://github.com/a8h1km/zoomies',
     linkLabel: 'GitHub',
     external: true
   },
@@ -219,13 +222,13 @@ export default function Home() {
         <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-6xl flex-col px-6 pb-10 pt-6 sm:px-10">
           <div className="mt-auto max-w-3xl pb-16 text-left sm:pb-20">
             <p className="text-xs font-medium uppercase tracking-[0.28em] text-zinc-200/80">
-              Software Engineer | Bengaluru
+              Software Development Engineer | Bengaluru
             </p>
             <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-6xl">
               Abhishek K M
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-200 sm:text-lg">
-              Backend and full-stack engineer. I build production systems with Kotlin, Spring Boot, React, and AWS, from media pipelines to remote device support.
+              Backend and full-stack engineer. I build production systems with Kotlin, Spring Boot, React, and AWS.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
@@ -260,46 +263,48 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-y border-zinc-800 bg-zinc-900/70">
-        <div className="mx-auto grid w-full max-w-6xl gap-4 px-6 py-8 sm:grid-cols-3 sm:px-10">
-          {focusAreas.map((area) => (
-            <article key={area.title} className="rounded-2xl border border-zinc-800 bg-zinc-900/70 p-5">
-              <p className="text-lg font-semibold text-zinc-100">{area.title}</p>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400">{area.summary}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section id="work" className="mx-auto w-full max-w-6xl px-6 py-18 sm:px-10">
-        <p className="max-w-3xl text-base leading-relaxed text-zinc-300">
-          Software engineer at Tohands. Before that, I shipped production systems in bioengineering, healthtech, and edtech.
-        </p>
-
-        <div className="mt-12 flex items-end justify-between gap-4">
-          <h2 className="text-3xl font-semibold tracking-tight text-white">Experience</h2>
+      <section id="work" className="mx-auto w-full max-w-6xl px-6 py-20 sm:px-10">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-3xl font-semibold tracking-tight text-white">Experience</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+              Software Development Engineer at Tohands. Previously shipped production systems across bioengineering, healthtech, and edtech.
+            </p>
+          </div>
           <p className="text-sm text-zinc-400">{experiences.length} roles</p>
         </div>
 
-        <div className="mt-6 space-y-4">
+        <div className="mt-8 space-y-5">
           {experiences.map((experience) => (
             <article
               key={`${experience.company}-${experience.period}`}
-              className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6"
+              className={
+                experience.isActive
+                  ? 'rounded-2xl border border-emerald-500/30 bg-zinc-900/90 p-6 sm:p-7'
+                  : 'rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 sm:p-7'
+              }
             >
               <div className="flex flex-wrap items-start justify-between gap-4">
-                <div className="flex items-center gap-2">
-                  {experience.isActive ? (
-                    <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />
-                  ) : null}
-                  <h3 className="text-xl font-medium text-zinc-100">{experience.company}</h3>
+                <div>
+                  <div className="flex items-center gap-2.5">
+                    {experience.isActive ? (
+                      <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" aria-hidden="true" />
+                    ) : null}
+                    <h3 className="text-xl font-medium text-zinc-100">{experience.company}</h3>
+                  </div>
+                  <p className="mt-1 text-sm text-zinc-300">{experience.role}</p>
                 </div>
                 <p className="text-sm text-zinc-400">{experience.period}</p>
               </div>
-              <p className="mt-1 text-sm text-zinc-300">{experience.role}</p>
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">{experience.summary}</p>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-300/90">{experience.summary}</p>
               {experience.highlights ? (
-                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-400 marker:text-emerald-400">
+                <ul
+                  className={
+                    experience.isActive
+                      ? 'mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-400 marker:text-emerald-400'
+                      : 'mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-400 marker:text-zinc-500'
+                  }
+                >
                   {experience.highlights.map((highlight) => (
                     <li key={highlight}>{highlight}</li>
                   ))}
