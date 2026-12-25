@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Abhishek K M | Software Engineer",
   description:
-    "Backend and full-stack engineer building production systems with React, FastAPI, and AWS.",
+    "Backend and full-stack engineer building production systems with Kotlin, Spring Boot, React, and AWS.",
 };
 
 export default function RootLayout({

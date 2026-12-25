@@ -39,7 +39,7 @@ const dockItems = [
     {
         title: 'Resume',
         icon: <IconFileCv className="h-full w-full text-neutral-700 dark:text-neutral-300" />,
-        href: '/Abhishek_KM_Resume_Apr_26.pdf'
+        href: '/Abhishek_KM_Resume_Dec_26.pdf'
     }
 ];
 

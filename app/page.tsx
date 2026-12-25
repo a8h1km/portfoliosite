@@ -8,7 +8,7 @@ const focusAreas = [
   },
   {
     title: 'Backend-heavy full stack',
-    summary: 'React on the front, FastAPI or Node on the back, with cloud infra that is practical and cost-aware.'
+    summary: 'React on the front, Spring Boot, FastAPI, or Node on the back, with cloud infra that is practical and cost-aware.'
   },
   {
     title: 'Applied AI that ships',
@@ -18,12 +18,27 @@ const focusAreas = [
 
 const experiences = [
   {
+    company: 'Tohands',
+    period: 'June 2026 - Present',
+    role: 'Software Engineer',
+    summary:
+      'Backend, internal tools, and cloud infrastructure for smart billing and payment devices used by small merchants in India.',
+    highlights: [
+      'Built the backend and support console for remote device support, giving engineers secure, time-limited access to field devices with a full audit history.',
+      'Built a media pipeline for image and video stories, with direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, Terraform infrastructure, and an admin publishing tool.',
+      'Built Laravel and Filament tools for support escalation, merchant payments, and settlement operations.',
+      'Built a server-side feature-flag service on the OpenFeature and OFREP standards, with rules cached in Redis.',
+      'Shipped production fixes across payments, settlements, and customer messaging, and added delivery logging for push notifications.',
+      'Moved container images to Amazon ECR and set up shared test and coverage reporting in GitHub Actions across four language stacks.'
+    ],
+    isActive: true
+  },
+  {
     company: 'BioCompute Inc',
     period: 'Jan 2026 - June 2026',
     role: 'Software Development Intern | Part-time',
     summary:
-      'Next.js + PostgreSQL production site, edge deployment on Raspberry Pi 5 via Docker + Nginx, CI/CD with GitHub Actions.',
-    isActive: false
+      'Next.js + PostgreSQL production site, edge deployment on Raspberry Pi 5 via Docker + Nginx, CI/CD with GitHub Actions.'
   },
   {
     company: 'MyManah',
@@ -43,12 +58,23 @@ const experiences = [
 
 const projects = [
   {
+    title: 'Zoomies',
+    description:
+      'A side-scrolling runner for mobile and desktop browsers, with eight animal characters, five worlds, 50 designed levels, and an endless mode. A beam-search solver checks that levels can be cleared, and a simulated player measures how hard they are. In development.',
+    tech: ['TypeScript', 'PixiJS', 'Box2D (WASM)', 'Web Audio', 'esbuild'],
+    accent: 'bg-orange-400',
+    href: 'https://github.com/a8h1km/zoomies',
+    linkLabel: 'GitHub',
+    external: true
+  },
+  {
     title: 'RAG Observability Pipeline',
     description:
       'Full-stack RAG pipeline with real-time observability dashboard for latency, token usage, and chunk confidence per query.',
     tech: ['Next.js', 'FastAPI', 'ChromaDB', 'LangChain', 'Groq'],
     accent: 'bg-emerald-400',
-    href: 'https://ragdog.a8h1km.me/',
+    href: 'https://github.com/a8h1km/RAGDog',
+    linkLabel: 'GitHub',
     external: true
   },
   {
@@ -92,7 +118,7 @@ const projects = [
 const skills = [
   {
     label: 'Languages',
-    keywords: ['Python', 'JavaScript', 'TypeScript', 'C++', 'C']
+    keywords: ['Kotlin', 'Python', 'TypeScript', 'JavaScript', 'PHP', 'C++', 'C']
   },
   {
     label: 'Frontend',
@@ -101,9 +127,13 @@ const skills = [
   {
     label: 'Backend',
     keywords: [
+      'Spring Boot',
       'FastAPI',
       'Node.js',
       'Express.js',
+      'Laravel',
+      'Filament',
+      'gRPC',
       'AWS Lambda',
       'REST APIs',
       'Microservices',
@@ -125,6 +155,13 @@ const skills = [
       'VPC',
       'Lambda',
       'Cognito',
+      'S3',
+      'CloudFront',
+      'MediaConvert',
+      'ECR',
+      'Terraform',
+      'Helm',
+      'Argo CD',
       'Docker',
       'Nginx',
       'Cloudflare',
@@ -135,7 +172,7 @@ const skills = [
   },
   {
     label: 'Databases',
-    keywords: ['PostgreSQL', 'MySQL', 'MongoDB', 'Supabase', 'Neon', 'ChromaDB']
+    keywords: ['PostgreSQL', 'Redis', 'MySQL', 'MongoDB', 'Supabase', 'Neon', 'ChromaDB']
   },
   {
     label: 'AI/ML',
@@ -188,7 +225,7 @@ export default function Home() {
               Abhishek K M
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-zinc-200 sm:text-lg">
-              Backend and full-stack engineer. I build production systems with React, FastAPI, and AWS from LLM pipelines to edge deployments.
+              Backend and full-stack engineer. I build production systems with Kotlin, Spring Boot, React, and AWS, from media pipelines to remote device support.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a
@@ -198,7 +235,7 @@ export default function Home() {
                 View projects
               </a>
               <a
-                href="/Abhishek_KM_Resume_Apr_26.pdf"
+                href="/Abhishek_KM_Resume_Dec_26.pdf"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-full border border-zinc-200/60 px-6 py-2.5 text-sm font-semibold text-zinc-100 transition hover:border-zinc-100"
@@ -236,12 +273,12 @@ export default function Home() {
 
       <section id="work" className="mx-auto w-full max-w-6xl px-6 py-18 sm:px-10">
         <p className="max-w-3xl text-base leading-relaxed text-zinc-300">
-          Final-year CS student shipping real systems across bioengineering, healthtech, and edtech end-to-end, in production.
+          Software engineer at Tohands. Before that, I shipped production systems in bioengineering, healthtech, and edtech.
         </p>
 
         <div className="mt-12 flex items-end justify-between gap-4">
           <h2 className="text-3xl font-semibold tracking-tight text-white">Experience</h2>
-          <p className="text-sm text-zinc-400">3 roles</p>
+          <p className="text-sm text-zinc-400">{experiences.length} roles</p>
         </div>
 
         <div className="mt-6 space-y-4">
@@ -261,6 +298,13 @@ export default function Home() {
               </div>
               <p className="mt-1 text-sm text-zinc-300">{experience.role}</p>
               <p className="mt-3 text-sm leading-relaxed text-zinc-400">{experience.summary}</p>
+              {experience.highlights ? (
+                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-zinc-400 marker:text-emerald-400">
+                  {experience.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              ) : null}
             </article>
           ))}
         </div>
@@ -290,7 +334,7 @@ export default function Home() {
                         rel={project.external ? 'noreferrer' : undefined}
                         className="inline-flex items-center rounded-full border border-emerald-300/50 bg-emerald-400/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-emerald-200 transition hover:bg-emerald-300 hover:text-zinc-900"
                       >
-                        Visit
+                        {project.linkLabel ?? 'Visit'}
                       </a>
                     ) : (
                       <span className="text-xs font-semibold text-zinc-500">Internal</span>
