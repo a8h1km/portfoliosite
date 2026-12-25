@@ -9,12 +9,12 @@ const experiences = [
     summary:
       'Backend, internal tools, and cloud infrastructure for smart billing and payment devices used by small merchants in India.',
     highlights: [
-      'Built the backend and support console for remote device support (Kotlin, Spring Boot, PostgreSQL, Laravel), giving engineers secure, time-limited access to field devices with a full audit history.',
-      'Built a media pipeline for image and video stories, with direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, Terraform infrastructure, and an admin publishing tool.',
-      'Built Laravel and Filament tools for support escalation, merchant payments, and settlement operations.',
-      'Built a server-side feature-flag service on the OpenFeature and OFREP standards, with rules cached in Redis.',
-      'Shipped production fixes across payments, settlements, and customer messaging, and added delivery logging for push notifications.',
-      'Moved container images to Amazon ECR and set up shared test and coverage reporting in GitHub Actions across four language stacks.'
+      'Built the backend, gRPC contract, and support console for remote device support (Kotlin, Spring Boot, PostgreSQL, Laravel), enabling engineers to troubleshoot field merchant devices securely with full actor audit history and extending the support access window from 12h to 24h.',
+      'Built a media pipeline for in-app merchant stories across dev, staging, and production — direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, Terraform IaC, and an admin publishing tool — enabling smooth playback across varied network conditions.',
+      'Built Laravel and Filament operations tools for support escalation, merchant payments, stories publishing, and settlement workflows.',
+      'Built an approval-gated, versioned localization publishing tool and a server-side feature-flag service on OpenFeature and OFREP standards with Redis-cached rules, decoupling feature rollouts and language updates from backend deploys.',
+      'Shipped production reliability fixes across payment reconciliation, settlement payout visibility, and customer messaging, and added delivery logging for push notifications.',
+      'Migrated container images from GHCR to Amazon ECR and rolled out unified PR test and coverage reporting in GitHub Actions across 4 language stacks to standardize pre-merge quality checks.'
     ],
     isActive: true
   },
