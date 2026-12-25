@@ -14,7 +14,7 @@ const experiences = [
       'Built Laravel and Filament operations tools for support escalation, merchant payments, stories publishing, and settlement workflows.',
       'Built an approval-gated, versioned localization publishing tool and a server-side feature-flag service on OpenFeature and OFREP standards with Redis-cached rules, decoupling feature rollouts and language updates from backend deploys.',
       'Shipped production reliability fixes across payment reconciliation, settlement payout visibility, and customer messaging, and added delivery logging for push notifications.',
-      'Migrated container images from GHCR to Amazon ECR and rolled out unified PR test and coverage reporting in GitHub Actions across 4 language stacks to standardize pre-merge quality checks.'
+      'Migrated container images from GHCR to Amazon ECR, and extended the shared CI test and coverage workflow used by 8 repositories, adding Gradle support and a single PR report.'
     ],
     isActive: true
   },
