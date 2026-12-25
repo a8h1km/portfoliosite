@@ -9,8 +9,8 @@ const experiences = [
     summary:
       'Backend, internal tools, and cloud infrastructure for smart billing and payment devices used by small merchants in India.',
     highlights: [
-      'Built the backend, gRPC contract, and support console for remote device support (Kotlin, Spring Boot, PostgreSQL, Laravel), enabling engineers to troubleshoot field merchant devices securely with full actor audit history and extending the support access window from 12h to 24h.',
-      'Built a media pipeline for in-app merchant stories across dev, staging, and production — direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, Terraform IaC, and an admin publishing tool — enabling smooth playback across varied network conditions.',
+      'Built the backend, gRPC contract, and support console for secure remote device support (Kotlin, Spring Boot, PostgreSQL, Laravel). In its first two months, engineers used it to resolve 61 support cases on 59 devices, with a median of about 6 hours from case opened to solved.',
+      'Built the media pipeline and admin publishing tool behind in-app merchant stories, with direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, and Terraform. The first month’s 16 stories drew 16,900+ views, with the top story reaching 1,100+ unique viewers.',
       'Built Laravel and Filament operations tools for support escalation, merchant payments, stories publishing, and settlement workflows.',
       'Built an approval-gated, versioned localization publishing tool and a server-side feature-flag service on OpenFeature and OFREP standards with Redis-cached rules, decoupling feature rollouts and language updates from backend deploys.',
       'Shipped production reliability fixes across payment reconciliation, settlement payout visibility, and customer messaging, and added delivery logging for push notifications.',
