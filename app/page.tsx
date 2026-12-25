@@ -10,10 +10,10 @@ const experiences = [
       'Backend, internal tools, and cloud infrastructure for smart billing and payment devices used by small merchants in India.',
     highlights: [
       'Built the backend, gRPC contract, and support console for secure remote device support (Kotlin, Spring Boot, PostgreSQL, Laravel). In its first two months, engineers used it to resolve 61 support cases on 59 devices, with a median of about 6 hours from case opened to solved.',
-      'Built the media pipeline and admin publishing tool behind in-app merchant stories, with direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, and Terraform. The first month’s 16 stories drew 16,900+ views, with the top story reaching 1,100+ unique viewers.',
+      'Built the media pipeline and admin publishing tool behind in-app merchant stories, with direct-to-S3 uploads, adaptive HLS streaming through MediaConvert and CloudFront, and Terraform. In the first month, 19 stories drew 19,400+ views from 3,200+ unique users.',
       'Built Laravel and Filament operations tools for support escalation, merchant payments, stories publishing, and settlement workflows.',
       'Built an approval-gated, versioned localization publishing tool and a server-side feature-flag service on OpenFeature and OFREP standards with Redis-cached rules, decoupling feature rollouts and language updates from backend deploys.',
-      'Shipped production reliability fixes across payment reconciliation, settlement payout visibility, and customer messaging, and added delivery logging for push notifications.',
+      'Shipped production fixes across payment reconciliation, settlement payouts, and customer messaging, including one that made 150,000+ previously skipped customer contacts across 7,500+ merchants eligible for WhatsApp due reminders.',
       'Migrated container images from GHCR to Amazon ECR, and extended the shared CI test and coverage workflow used by 8 repositories, adding Gradle support and a single PR report.'
     ],
     isActive: true
